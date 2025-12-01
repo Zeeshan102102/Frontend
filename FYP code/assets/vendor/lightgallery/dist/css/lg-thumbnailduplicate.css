@@ -1,0 +1,66 @@
+/* LightGallery Thumbnails Plugin - Cleaned Version */
+
+/* Thumbnail container */
+.lg-outer .lg-thumb-outer {
+  background: rgba(0, 0, 0, 0.45);
+  bottom: 0;
+  position: absolute;
+  width: 100%;
+  z-index: 1080;
+  text-align: center;
+  transition: transform 0.25s ease;
+}
+
+.lg-outer.lg-thumb-open .lg-thumb-outer {
+  transform: translate3d(0, 0, 0);
+}
+
+.lg-outer .lg-thumb-outer.lg-grab .lg-thumb-item {
+  cursor: grab;
+}
+
+.lg-outer .lg-thumb-outer.lg-grabbing .lg-thumb-item {
+  cursor: grabbing;
+}
+
+/* Thumbnail list */
+.lg-outer .lg-thumb {
+  padding: 5px 0;
+  margin: 0 auto;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.lg-outer .lg-thumb-item {
+  display: inline-block;
+  overflow: hidden;
+  height: 75px;
+  margin: 0 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.lg-outer .lg-thumb-item img {
+  height: 100%;
+  width: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+/* Active state */
+.lg-outer .lg-thumb-item.active {
+  border: 2px solid #fff;
+}
+
+/* Hover effect */
+.lg-outer .lg-thumb-item:hover {
+  transform: scale(1.05);
+}
+
+/* Hide thumbnails when closed */
+.lg-outer.lg-hide-thumbnails .lg-thumb-outer {
+  transform: translate3d(0, 100%, 0);
+}

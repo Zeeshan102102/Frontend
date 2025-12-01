@@ -1,0 +1,30 @@
+.lg-outer .lg-img-wrap,
+.lg-outer .lg-item {
+  transition: transform 0.3s ease;
+}
+
+.lg-outer.lg-zoom-dragging .lg-img-wrap {
+  transition-duration: 0s;
+}
+
+.lg-outer .lg-item.lg-complete.lg-zoomable .lg-img-wrap {
+  cursor: zoom-in;
+}
+
+.lg-outer .lg-item.lg-complete.lg-zoomed .lg-img-wrap {
+  cursor: move;
+  cursor: grab;
+}
+
+.lg-outer .lg-item.lg-complete.lg-zoomed .lg-img-wrap:active {
+  cursor: grabbing;
+}
+
+.lg-outer .lg-item.lg-complete.lg-zoomable .lg-object {
+  transition: transform 0.3s ease, opacity 0.15s ease;
+  transform: scale3d(1,1,1);
+}
+
+.lg-outer .lg-item.lg-complete.lg-zoomed .lg-object {
+  transition: transform 0.3s ease;
+}
